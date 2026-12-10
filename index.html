@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mac Store — Buy MacBook</title>
+<meta name="description" content="Buy MacBook Air and MacBook Pro. Simple. Powerful. Yours.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo" aria-label="Mac Store">
+      <svg width="18" height="22" viewBox="0 0 814 1000" fill="currentColor"><path d="M788 340c-6 5-109 62-109 190 0 148 130 200 134 201-1 3-21 71-69 141-43 61-88 122-156 122s-86-40-165-40c-77 0-104 41-167 41s-106-57-156-127C46 790 0 663 0 542c0-194 126-297 250-297 66 0 121 43 163 43 40 0 102-46 177-46 29 0 131 3 198 100zM554 159c31-37 53-88 53-139 0-7-1-14-2-20-50 2-110 34-146 75-28 32-55 83-55 135 0 8 1 16 2 19 3 1 8 1 13 1 45 0 102-30 135-71z"/></svg>
+    </a>
+    <nav class="links">
+      <a href="#products">Mac</a>
+      <a href="#compare">Compare</a>
+      <a href="#why">Why Mac</a>
+      <a href="#support">Support</a>
+    </nav>
+    <button class="bag" id="bagBtn" aria-label="Open bag">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="badge" id="badge" hidden>0</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow">New</p>
+    <h1>MacBook.</h1>
+    <p class="tagline">Light. Fast. Unmistakably Mac.</p>
+    <div class="cta">
+      <a class="btn" href="#products">Shop now</a>
+      <a class="link" href="#compare">Compare models ›</a>
+    </div>
+    <img class="hero-img" src="img/hero.jpg" width="1280" height="720" alt="MacBook on a white background">
+  </section>
+
+  <section class="products" id="products">
+    <h2 class="section-title">Choose your Mac.</h2>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="band dark" id="why">
+    <h2>Why Mac.</h2>
+    <div class="features">
+      <div class="feat"><span class="big">18<small>hrs</small></span><p>Battery life that lasts all day and into the night.</p></div>
+      <div class="feat"><span class="big">M-series</span><p>Apple silicon. Remarkably fast and incredibly efficient.</p></div>
+      <div class="feat"><span class="big">Liquid</span><p>A stunning Retina display with brilliant colour.</p></div>
+      <div class="feat"><span class="big">1.24<small>kg</small></span><p>Thin and light enough to go anywhere you do.</p></div>
+    </div>
+  </section>
+
+  <section class="compare" id="compare">
+    <h2 class="section-title">Which Mac is right for you?</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th></th><th>MacBook Air 13″</th><th>MacBook Pro 14″</th><th>MacBook Pro 16″</th></tr></thead>
+        <tbody>
+          <tr><th>Display</th><td>13.6″ Liquid Retina</td><td>14.2″ Liquid Retina XDR</td><td>16.2″ Liquid Retina XDR</td></tr>
+          <tr><th>Chip</th><td>M-series</td><td>M-series Pro</td><td>M-series Pro / Max</td></tr>
+          <tr><th>Memory</th><td>up to 24GB</td><td>up to 48GB</td><td>up to 128GB</td></tr>
+          <tr><th>Battery</th><td>up to 18 hrs</td><td>up to 22 hrs</td><td>up to 24 hrs</td></tr>
+          <tr><th>Weight</th><td>1.24 kg</td><td>1.55 kg</td><td>2.14 kg</td></tr>
+          <tr><th>From</th><td>$999</td><td>$1,599</td><td>$2,499</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="band light" id="support">
+    <h2>We’re here to help.</h2>
+    <div class="features three">
+      <div class="feat"><h3>Free delivery</h3><p>Free shipping on every order, delivered to your door.</p></div>
+      <div class="feat"><h3>14-day returns</h3><p>Not in love? Send it back within 14 days.</p></div>
+      <div class="feat"><h3>1-year warranty</h3><p>Every Mac comes with a full one-year warranty.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Demo store. Product names and designs are used for illustration only.</p>
+  <p>© 2026 Mac Store</p>
+</footer>
+
+<!-- Product modal -->
+<div class="overlay" id="productOverlay" hidden>
+  <div class="sheet" role="dialog" aria-modal="true">
+    <button class="close" data-close aria-label="Close">×</button>
+    <div class="sheet-body" id="productBody"></div>
+  </div>
+</div>
+
+<!-- Bag drawer -->
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-head"><h3>Bag</h3><button class="close static" id="drawerClose" aria-label="Close">×</button></div>
+  <div class="drawer-items" id="drawerItems"></div>
+  <div class="drawer-foot" id="drawerFoot"></div>
+</aside>
+<div class="scrim" id="scrim" hidden></div>
+
+<!-- Checkout -->
+<div class="overlay" id="checkoutOverlay" hidden>
+  <div class="sheet small" role="dialog" aria-modal="true">
+    <button class="close" data-close aria-label="Close">×</button>
+    <div class="sheet-body" id="checkoutBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
